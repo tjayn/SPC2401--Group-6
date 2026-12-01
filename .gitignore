@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+.idea/
+*.iml
+.vscode/
+*.log
+!evidence/*.log
+keystore*
+*.jks
+*.pem
+.env
