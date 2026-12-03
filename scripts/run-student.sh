@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-HOST="${GRADE_REGISTR_HOST:-localhost}"
+HOST="${GRADE_REGISTRY_HOST:-localhost}"
 PORT="${GRADE_REGISTRY_PORT:-1099}"
 LEASE="${GRADE_LEASE_MILLIS:-120000}"
 exec java \
