@@ -1,0 +1,4 @@
+[17:01:54] subscribed KYU002 lease=60000ms
+[17:01:54] callback endpoint taken offline to exercise failed-delivery handling
+[17:01:54] offline callback was skipped after repeated delivery failures
+[17:01:54] unsubscribed KYU002

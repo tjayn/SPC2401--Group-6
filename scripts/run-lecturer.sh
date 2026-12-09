@@ -9,4 +9,4 @@ exec java \
   -Dgrade.registry.host="${HOST}" \
   -Dgrade.registry.port="${PORT}" \
   -Dgrade.notifier.threads="${THREADS}" \
-  -cp target/classes ke.kyu.grade.server.GradeServer
+  -cp target/classes ke.kyu.grade.client.LecturerClient "$@"

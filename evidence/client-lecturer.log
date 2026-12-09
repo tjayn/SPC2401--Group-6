@@ -1,0 +1,7 @@
+[17:01:54] submitMark OK student=KYU001 unit=SPC2401 mark=78 req=evidence-submit-6eb82ca6-b376-415f-8034-b3aa84882cbb
+[17:01:54] getMark KYU001/SPC2401 = 78
+[17:01:54] submitMark OK student=KYU002 unit=SPC2401 mark=66
+[17:01:54] publishMarks OK unit=SPC2401 req=evidence-publish-cfd48fc9-2b08-4256-9e57-5a60897b17d8
+[17:01:54] publishMarks OK unit=SPC2401 req=evidence-publish-252970ae-ebaa-4d9c-a9da-a47aadfe0dde
+[17:01:54] publishMarks OK unit=SPC2401 req=evidence-publish-efab13b8-0787-4f65-8ba8-1e1de9c35e65
+[17:01:54] publishMarks OK unit=SPC2401 req=evidence-publish-fc42fb27-a833-46d5-bfbf-c5198cd8ccdf

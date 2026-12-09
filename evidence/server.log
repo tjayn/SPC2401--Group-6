@@ -1,0 +1,14 @@
+[17:01:54] evidence RMI server started
+[17:01:54] subscribe KYU001 lease=60000ms
+[17:01:54] subscribe KYU002 lease=60000ms
+[17:01:54] submitMark KYU001/SPC2401=78 req=evidence-submit-6eb82ca6-b376-415f-8034-b3aa84882cbb
+[17:01:54] submitMark KYU002/SPC2401=66 req=evidence-submit-f4595f91-fc40-4dde-8676-17de3930974d
+[17:01:54] publishMarks SPC2401 -> 2 subscriber(s) req=evidence-publish-cfd48fc9-2b08-4256-9e57-5a60897b17d8
+[17:01:54] WARN listener KYU002 unreachable (java.rmi.NoSuchObjectException: no such object in table) failures=1
+[17:01:54] publishMarks SPC2401 -> 2 subscriber(s) req=evidence-publish-252970ae-ebaa-4d9c-a9da-a47aadfe0dde
+[17:01:54] WARN listener KYU002 unreachable (java.rmi.NoSuchObjectException: no such object in table) failures=2
+[17:01:54] publishMarks SPC2401 -> 2 subscriber(s) req=evidence-publish-efab13b8-0787-4f65-8ba8-1e1de9c35e65
+[17:01:54] WARN listener KYU002 unreachable (java.rmi.NoSuchObjectException: no such object in table) failures=3
+[17:01:54] publishMarks SPC2401 -> 1 subscriber(s) req=evidence-publish-fc42fb27-a833-46d5-bfbf-c5198cd8ccdf
+[17:01:54] unsubscribe KYU001 removed=true
+[17:01:54] unsubscribe KYU002 removed=false
