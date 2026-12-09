@@ -102,6 +102,13 @@ Multi-host: add `-Djava.rmi.server.hostname=<server-ip>` to the server JVM.
 
 ## Layout
     src/main/java/ke/kyu/grade/{common,server,client}
+<<<<<<< HEAD
     src/test/java/ke/kyu/grade
     docs/     report.md, report.pdf, class-diagram.png, perf-graphs/
     scripts/  Bash launchers (*.sh), Windows launchers/build (*.cmd)
+=======
+    src/test/java/ke/kyu/grade.
+    docs/     report + diagrams + perf graphs
+    evidence/ logs, screenshots, perf.csv
+    scripts/  run-*.sh
+>>>>>>> c54cd12034d81e908e7ee4482a395a26f373445a

@@ -30,7 +30,12 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
+<<<<<<< HEAD
         <version>3.13.0</version>
+=======
+        <version>3.11.0</version>
+               
+>>>>>>> c54cd12034d81e908e7ee4482a395a26f373445a
       </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
